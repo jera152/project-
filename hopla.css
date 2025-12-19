@@ -1,0 +1,392 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-color: #faf7f7;
+  color: #f0eded;
+
+ overflow-x: hidden;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #070000;
+  padding: 10px 20px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #f0eded;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  
+}
+
+.nav-left {
+  text-decoration: underline;
+  display: flex;
+  gap: 10px; 
+  justify-content: flex-start;
+}
+.nav-center1 {
+    position: absolute;  
+    left: 44%;
+    
+    color: white;
+   
+
+}
+
+.nav-center2 {
+  position: absolute;  
+    left: 47%;
+    
+    color: white;
+}
+.nav-center {
+  text-align: center;
+  flex: 1;
+  margin-right: 250px;
+}
+
+.nav-right {
+  text-align: center;
+  float: right;
+}
+
+.nav-right1 {
+  position: absolute;  
+    left: 90%;
+    
+    color: white;
+   
+
+}
+
+
+.up1 {
+  margin-top: -300px;
+width: 100%;
+  text-align: center;
+  padding: 20px; 
+  background-color: #000000;
+  
+  font-size: 0.9;
+}
+.up2 {
+  margin-top: 220px;
+  width: 100%;
+  text-align: center;
+  padding: 20px; 
+  background-color: #000000;
+  
+  font-size: 0.9;
+}
+.down {
+margin-top: 500px;
+ width: 100%;
+  text-align: center;
+  padding: 20px; 
+  background-color: #000000;
+  
+  font-size: 0.9;
+}
+.titel {
+
+  color: #000000;
+  position: relative;
+  right: 50px;
+  display: block;
+  text-align: center;
+}
+
+.title {
+    display: block;
+  width: 50%;         
+  margin: 0 auto;      
+  text-align: center; 
+  color: #060000;
+  
+
+}
+h2  {
+text-align: center;
+}
+
+p {
+    color: #060000;
+    text-align: center;
+}
+ 
+.box1 {
+    margin-top: -600px;
+    position: relative;
+    right: -10px;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc); 
+  border-radius: 20px;  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  padding: 30px; 
+  width: 300px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #333;
+ 
+}
+
+.box2 {
+    margin-top: 120px;
+    float: right;
+    position: relative;
+    left: 330px;
+    
+     background: linear-gradient(135deg, #e0c3fc, #8ec5fc); 
+  border-radius: 20px;  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  padding: 30px; 
+  width: 300px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #333;
+  
+}
+
+.box3 {
+    margin-top: 400px;
+    position: relative;
+    right: -20px;
+     background: linear-gradient(135deg, #e0c3fc, #8ec5fc); 
+  border-radius: 20px;  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  padding: 30px; 
+  width: 300px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #333;
+  
+}
+
+.box4 {
+  
+  align-items: center;
+ 
+  margin-top: 220px;
+  float: right;
+  position: relative;
+  right: 50px;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc); 
+  border-radius: 20px;  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  padding: 30px; 
+  width: 300px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #333;
+
+}
+.box4 img {
+width: 100%;     
+  border-radius: 10px;
+}
+
+.box5 {
+  margin: 0 auto;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc); 
+  border-radius: 20px;  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  padding: 30px; 
+  width: 300px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #333;
+  
+}
+.box5 img {
+  width: 100%;     
+  border-radius: 10px;
+}
+.box6 {
+  position: relative;
+  top: -370px;
+  left: 50px;
+  background: linear-gradient(135deg, #e0c3fc, #8ec5fc); 
+  border-radius: 20px;  
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+  padding: 30px; 
+  width: 300px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #333;
+ 
+}
+.box6 img {
+  width: 100%;     
+  border-radius: 10px;
+}
+
+.box7 {
+  background-color: #0d1b2a; 
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  position: relative;
+  left: 200px;
+  margin-top: 80px;
+}
+.box8 {
+  background-color: #0d1b2a; 
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  position: relative;
+  float: left;
+  left: 50px;
+  
+}
+
+.box9 {
+  background-color: #0d1b2a; 
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  position: relative;
+  margin-top: -80px;
+  float: right;
+  right: 50px;
+}
+
+.box10 {
+  background-color: #0d1b2a; 
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  position: relative;
+  margin-top: 25px;
+  float: right;
+  right: 50px;
+}
+
+.box11 {
+  background-color: #0d1b2a; 
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  position: relative;
+  float: left;
+  left: 50px;
+}
+
+.box1:hover,
+.box2:hover,
+.box3:hover,
+.box4:hover,
+.box5:hover,
+.box6:hover,
+.box7:hover,
+.box8:hover,
+.box9:hover,
+.box10:hover,
+.box11:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.text {
+  color: #faf7f7;
+}
+
+img {
+   width: 500px;
+    border-radius: 100px;
+}
+
+.foto {
+  display: flex;
+  justify-content: space-between; 
+}
+
+.foto1{
+  display: flex;
+  justify-content: space-between;
+  margin-top: -250px;
+  float: right;
+}
+
+.foto2 {
+   display: flex;
+  justify-content: space-between;
+  margin-top: 200px;
+}
+
+.ti {
+  color: #000000;
+}
+body {
+  
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  text-align: center;
+  
+}
+
+
+form {
+  background-color: rgb(0, 0, 0);
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 90%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+body.dark h1{
+  color: #f0eded;
+}
+
+body.dark p text {
+  color: #f0eded;
+}
+
+body.dark {
+    background-color: rgb(21, 21, 21);
+    color: white;}
+
+    
+
+#darkToggle {
+  position: fixed;
+  bottom: 20px;       /* afstand van onderkant */
+  left: 20px;         /* afstand van linkerkant */
+  padding: 10px 14px;
+  border: none;
+  cursor: pointer;
+  background: #111;
+  color: #f0eded;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-shadow: 0 0 8px #000;
+ 
+
+}
+
+#darkToggle:hover {
+  background: #333;
+  transform: scale(1.05);
+}

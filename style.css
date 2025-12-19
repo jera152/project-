@@ -1,0 +1,299 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+
+
+
+   .cookie-banner {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      background: #111;
+      color: #fff;
+      padding: 5px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+    }
+
+.cookie-buttons button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  color: #111;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.cookie-buttons button:hover {
+  opacity: 0.8;
+}
+
+.reset-cookie {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  padding: 10px 14px;
+  border: none;
+  background: #444;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 99999;
+}
+.col1 {
+  color: #f0eded;
+}
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-color: #faf7f7;
+  color: #f0eded;
+  
+}
+ 
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #070000;
+  padding: 10px 20px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #f0eded;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  
+}
+
+.nav-left {
+  text-decoration: underline;
+  display: flex;
+  gap: 10px; 
+  justify-content: flex-start;
+}
+
+.nav-center {
+  text-align: center;
+  flex: 1;
+  margin-right: 315px;
+}
+
+.nav-right {
+  text-align: right;
+}
+
+ 
+
+main.home {
+  text-align: center;
+  margin-top: 150px;
+}
+ 
+main.home h1 {
+  margin-bottom: 50px;
+  font-size: 1.8rem;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 10px #060000;
+}
+
+ 
+main.page {
+  text-align: center;
+  margin-top: 100px;
+  padding: 40px;
+}
+ 
+
+.up {
+  text-align: center;
+  padding: 5px;
+  background-color: #000000;
+  margin-top: -300px;
+  font-size: 0.9;
+}
+ 
+ h2 {
+    margin-top: -100px;
+    color: #060000;
+ }
+ img {
+    width: 200px;
+    border-radius: 10px;
+ }
+
+ p {
+    margin-top: 100px;
+    text-align: center;
+    color: #060000;
+ }
+ p {
+    margin-top: 100px;
+    
+    color: #060000;
+ }
+
+ p {
+    margin-top: 100px;
+   
+    color: #060000;
+ }
+
+ .box1 {
+    color: #f0eded;
+    border: #060000 2px;
+    padding: 20px;
+    width: 300px;            
+  background-color: #000000; 
+  border-radius: 10px;     
+
+ }
+
+ .box2 {
+    position: relative;
+    top: -170px;
+    margin: 0 auto;
+    color: #f0eded;
+    border: #060000 2px;
+    padding: 20px;
+    width: 300px;            
+  background-color: #000000; 
+  border-radius: 10px;     
+
+ }
+
+ .box3 {
+    position: relative;
+    top: -460px;
+   margin-left: auto;
+     color: #f0eded;
+    border: #060000 2px;
+    padding: 20px;
+    width: 300px;            
+  background-color: #000000; 
+  border-radius: 10px;     
+ }
+
+ 
+ .box1, .box2, .box3 {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box1:hover, .box2:hover, .box3:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+body.dark h2 {
+  color: #f0eded;
+}
+
+body.dark {
+    background-color: rgb(21, 21, 21);
+    color: rgb(255, 255, 255);}
+
+
+
+#darkToggle {
+  position: fixed;
+  bottom: 20px;       
+  left: 20px;         
+  padding: 10px 14px;
+  border: none;
+  cursor: pointer;
+  background: #111;
+  color: #f0eded;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-shadow: 0 0 8px #000;
+ 
+
+}
+
+#darkToggle:hover {
+  background: #333;
+  transform: scale(1.05);
+}
+
+
+
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #222;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.countdown {
+  color: #f0eded;
+}
+
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-left {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background: #070000;
+    width: 100%;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+    display: none;
+    text-align: center;
+  }
+
+  .nav-left.show {
+    display: flex;
+  }
+
+  .nav-center,
+  .nav-right {
+    display: none;
+  }
+}
+.hamburger {
+  display: flex;
+  font-size: 17px;
+  cursor: pointer;
+  color: #f0eded;
+}
